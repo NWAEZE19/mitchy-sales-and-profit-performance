@@ -5,7 +5,7 @@ An interactive dashboard that tracks sales, profit, customer sentiment and demog
 ## 🖼️ Dashboard Preview
 
 ### Page 1–Overview
-![Page1-Overview](images/page1-overview.png)
+![Page1-Overview](page1-overview.png)
 
 ## Table of Contents
 
